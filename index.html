@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17150f">
+  <meta name="description" content="Get lost in The Backrooms: Lost Below. Explore six liminal levels, collect fuses, and find the exit.">
+  <title>The Backrooms: Lost Below</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Lost Below home"><span class="brand-mark">LB</span><span>LOST <b>BELOW</b></span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#experience">The experience</a><a href="#levels">Levels</a><a href="#controls">Controls</a>
+      <a class="nav-download" href="#download">Download game <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <img class="hero-art" src="assets/backrooms-corridor.svg" alt="An abandoned yellow corridor lit by fluorescent lights in the Backrooms">
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> A LIMINAL HORROR GAME</p>
+        <h1>THE BACKROOMS:<br><em>LOST BELOW</em></h1>
+        <p class="hero-lede">You fell through the world. The corridor feels familiar. The exit doesn't.</p>
+        <div class="hero-actions"><a class="button button-primary" href="downloads/Backrooms-macOS.zip" download>Download for macOS <span>↓</span></a><a class="button button-outline" href="downloads/Backrooms-Windows.zip" download>Download for Windows <span>↓</span></a><a class="button button-quiet" href="#experience">Explore the game <span>↘</span></a></div>
+        <div class="hero-meta"><span><b>06</b> WAYS TO GET LOST</span><i></i><span>SOLO <b>·</b> CO-OP LOBBY</span><i></i><span>MACOS + WINDOWS</span></div>
+      </div>
+      <div class="hero-coordinate">UNKNOWN LOCATION <span>LEVEL 0</span></div>
+      <div class="vertical-note">KEEP MOVING / KEEP LISTENING</div>
+    </section>
+
+    <section class="intro section-pad" id="experience">
+      <div class="section-label"><span>01</span> THE EXPERIENCE</div>
+      <div class="intro-grid">
+        <h2>A place where<br>you <em>don't belong.</em></h2>
+        <div class="intro-body"><p class="big-copy">Flickering fluorescents. Carpet that never dries. Something counting your footsteps.</p><p>Explore the endless corridors, find the fuses, and reach the exit before the Stalker finds you. Play alone or create an online lobby and invite your friends.</p><a class="text-link" href="#levels">Explore all six levels <span>↘</span></a></div>
+      </div>
+      <div class="stats-row"><div><strong>06</strong><span>UNIQUE LEVELS</span></div><div><strong>03</strong><span>DIFFICULTY SETTINGS</span></div><div><strong>04</strong><span>PLAYERS PER LOBBY</span></div><div><strong>01</strong><span>EXIT. MAYBE.</span></div></div>
+    </section>
+
+    <section class="levels-section section-pad" id="levels">
+      <div class="section-head"><div><div class="section-label"><span>02</span> THE LEVELS</div><h2>Six ways to go <em>wrong.</em></h2></div><p>Every doorway takes you deeper. Pick a level from the main menu, or keep going when you find the exit.</p></div>
+      <div class="level-grid">
+        <article class="level-card level-0"><div class="level-image"><span class="level-number">00</span><span class="level-tag">ENTRY POINT</span><div class="mini-hall"></div></div><div class="level-info"><div><h3>The Lobby</h3><p>Yellow walls. Damp carpet. A hum with no source.</p></div><span class="level-arrow">↗</span></div></article>
+        <article class="level-card level-1"><div class="level-image"><span class="level-number">01</span><span class="level-tag">DARKER</span><div class="mini-hall"></div></div><div class="level-info"><div><h3>Habitable Zone</h3><p>The lights flicker. Something moves in the dark.</p></div><span class="level-arrow">↗</span></div></article>
+        <article class="level-card level-2"><div class="level-image"><span class="level-number">02</span><span class="level-tag">PIPEWORK</span><div class="mini-hall"></div></div><div class="level-info"><div><h3>Pipe Dreams</h3><p>Blue haze and pipes that run behind the walls.</p></div><span class="level-arrow">↗</span></div></article>
+        <article class="level-card level-3"><div class="level-image"><span class="level-number">03</span><span class="level-tag">FORGOTTEN</span><div class="mini-hall"></div></div><div class="level-info"><div><h3>Forgotten Hotel</h3><p>A hotel corridor with rooms missing from the map.</p></div><span class="level-arrow">↗</span></div></article>
+        <article class="level-card level-4"><div class="level-image"><span class="level-number">04</span><span class="level-tag">UNDERWATER?</span><div class="mini-hall"></div></div><div class="level-info"><div><h3>Poolrooms</h3><p>A quiet, flooded place in cool blue light.</p></div><span class="level-arrow">↗</span></div></article>
+        <article class="level-card level-5"><div class="level-image"><span class="level-number">05</span><span class="level-tag">POWER DOWN</span><div class="mini-hall"></div></div><div class="level-info"><div><h3>Electrical Station</h3><p>Green fluorescent light. A switchboard that knows your name.</p></div><span class="level-arrow">↗</span></div></article>
+      </div>
+    </section>
+
+    <section class="feature-band">
+      <div class="feature-art"><img src="assets/flashlight.svg" alt="A flashlight beam cutting through a dark corridor"></div>
+      <div class="feature-copy"><div class="section-label"><span>03</span> WATCH YOUR STEP</div><h2>The light helps.<br><em>A little.</em></h2><p>Your flashlight shows the way, but it won't keep you safe. Find three fuses, and listen for whatever is following you.</p><a class="text-link" href="#controls">Learn the controls <span>↘</span></a></div>
+      <div class="feature-stamp">DON'T<br>LOOK<br>BACK</div>
+    </section>
+
+    <section class="controls section-pad" id="controls">
+      <div class="section-label"><span>04</span> CONTROLS</div><div class="controls-row">
+        <h2>Keep it<br><em>simple.</em></h2>
+        <div class="key-list"><div><span class="key">W</span><span class="key">A</span><span class="key">S</span><span class="key">D</span><p>Move</p></div><div><span class="key wide">MOUSE</span><p>Look around</p></div><div><span class="key wide">SHIFT</span><p>Run</p></div><div><span class="key">F</span><p>Toggle flashlight</p></div><div><span class="key wide">ESC</span><p>Pause menu</p></div><div><span class="key">E</span><p>Open the exit</p></div></div>
+      </div>
+    </section>
+
+    <section class="download-section section-pad" id="download">
+      <div class="download-glow"></div><div class="section-label"><span>05</span> YOU'RE ALREADY HERE</div><h2>Going <em>back?</em></h2><p>Download the game. Pick a level. Listen carefully.</p><div class="hero-actions"><a class="button button-primary" href="downloads/Backrooms-macOS.zip" download>Download for macOS <span>↓</span></a><a class="button button-outline" href="downloads/Backrooms-Windows.zip" download>Download for Windows <span>↓</span></a><a class="button button-quiet" href="downloads/BackroomsUnity-project.zip" download>Unity project <span>↗</span></a></div><span class="download-note">MACOS + WINDOWS · ZIP FILES · FREE</span>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">LB</span><span>LOST <b>BELOW</b></span></a><span>IF YOU CAN HEAR THE HUM, YOU'RE CLOSE.</span><a href="#home">BACK TO TOP ↑</a></footer>
+</body>
+</html>
